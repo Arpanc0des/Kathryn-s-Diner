@@ -893,19 +893,20 @@ section {
   padding: 0;
   margin: 0 auto 0 auto;
   list-style: none;
-  text-align: center;
-  border-radius: 50px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
 }
 
 .menu #menu-flters li {
   cursor: pointer;
-  display: inline-block;
-  padding: 8px 12px 10px 12px;
-  font-size: 20px;
+  padding: 6px 12px 8px 12px;
+  font-size: 18px;
   font-weight: 500;
   line-height: 1;
   color: #fff;
-  margin-bottom: 10px;
+  margin: 3px 5px;
   transition: all ease-in-out 0.3s;
   border-radius: 50px;
   font-family: "Playfair Display", serif;
@@ -921,16 +922,30 @@ section {
 
 .menu #menu-flters .menu-filter-group-label {
   cursor: default;
-  font-size: 13px;
-  font-weight: 600;
-  letter-spacing: 2px;
+  flex-basis: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3px;
   text-transform: uppercase;
   color: #cda45e;
   font-family: "Poppins", sans-serif;
-  padding: 16px 0 4px 0;
-  width: 100%;
-  display: block;
+  padding: 18px 30px 2px 30px;
+  margin: 0;
   pointer-events: none;
+  opacity: 0.75;
+}
+
+.menu #menu-flters .menu-filter-group-label::before,
+.menu #menu-flters .menu-filter-group-label::after {
+  content: '';
+  flex: 1;
+  max-width: 60px;
+  height: 1px;
+  background: #cda45e;
 }
 
 .menu .menu-item {
