@@ -2,7 +2,7 @@
   var container = document.getElementById('menu-container');
   if (!container) return;
 
-  fetch('assets/js/menu.json')
+  fetch('assets/js/menu_2026.json')
     .then(function (r) { return r.json(); })
     .then(function (items) {
       container.innerHTML = items.map(function (item) {
