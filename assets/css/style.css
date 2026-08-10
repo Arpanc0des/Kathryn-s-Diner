@@ -919,6 +919,20 @@ section {
   margin-right: 0;
 }
 
+.menu #menu-flters .menu-filter-group-label {
+  cursor: default;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #cda45e;
+  font-family: "Poppins", sans-serif;
+  padding: 16px 0 4px 0;
+  width: 100%;
+  display: block;
+  pointer-events: none;
+}
+
 .menu .menu-item {
   margin-top: 50px;
 }
